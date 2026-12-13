@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CareWeb — Care and clarity in every click</title>
+  <meta name="description" content="CareWeb is a browser extension that helps older adults use government and online banking websites with confidence.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 40 40">
+      <path d="M5 5v28l7-6 5 11 5-2-5-11h9z" fill="#0F3D68"/>
+      <path d="M29 17s-7-4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5-7 9-7 9z" fill="#E86A17"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="phone-banner">
+    <span>Using an Android phone? Get the CareWeb app.</span>
+    <a class="btn warm" href="careweb.apk" download="CareWeb.apk">Download app</a>
+  </div>
+
+  <header class="nav">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="CareWeb home"><svg width="36" height="36"><use href="#logo"/></svg>Care<span>Web</span></a>
+      <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+      <nav id="links" aria-label="Main">
+        <a href="#how">How it works</a><a href="#features">Features</a><a href="#app">Android app</a><a href="#demo">Try it</a><a href="#install">Install</a>
+        <a class="btn" href="#install">Get CareWeb</a>
+      </nav>
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="en" aria-pressed="true">EN</button><button data-lang="ru" aria-pressed="false">RU</button><button data-lang="az" aria-pressed="false">AZ</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div>
+        <h1>Care and clarity in every click</h1>
+        <p class="lead">CareWeb helps older adults use government and online banking websites with confidence. Bigger text, spoken pages and calm step-by-step help, so families can worry less.</p>
+        <div class="cta"><a class="btn" href="#demo">Try the live demo</a><a class="btn ghost" href="#how">See how it works</a></div>
+      </div>
+      <figure class="frame" aria-label="CareWeb assistant preview">
+        <div class="chrome"><i></i><i></i><i></i><span>public-services.example</span></div>
+        <div class="preview">
+          <div class="page"><h3>Benefits services</h3><p>Find and request your benefits documents online.</p><span class="btn sm">Request statement</span></div>
+          <aside><strong>CareWeb Assistant</strong>
+            <span>Increase Text Size</span><span>Read Aloud</span><span>Simple Mode</span><span>Step-by-Step Guide</span><span class="em">Emergency Help</span></aside>
+        </div>
+      </figure>
+    </section>
+
+    <section class="band" id="how">
+      <div class="wrap">
+        <h2>How CareWeb works in 4 steps</h2>
+        <ol class="steps">
+          <li><div class="slot"><img src="step1.jpeg" alt="Portal with CareWeb icon in the toolbar" onerror="this.remove()"><em>Screenshot 1</em></div><h3>Open Portal</h3><p>Spot CareWeb right in the browser toolbar.</p></li>
+          <li><div class="slot"><img src="step2.jpeg" alt="CareWeb assistant opened on a login page" onerror="this.remove()"><em>Screenshot 2</em></div><h3>Open CareWeb for Help</h3><p>Launch the assistant with clear controls.</p></li>
+          <li><div class="slot"><img src="step3.jpeg" alt="PIN code field highlighted with a tip" onerror="this.remove()"><em>Screenshot 3</em></div><h3>Step-by-Step Guide</h3><p>Highlight key fields like PIN code inputs with clear tips.</p></li>
+          <li><div class="slot"><img src="step4.jpeg" alt="Confirmation screen with account information" onerror="this.remove()"><em>Screenshot 4</em></div><h3>Safe Confirmation</h3><p>Verify account actions and status with confidence.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap" id="features">
+      <h2>Five tools, zero clutter</h2>
+      <div class="grid">
+        <article><h3>Increase Text Size</h3><p>Make text on any page larger in gentle steps, without breaking the layout.</p></article>
+        <article><h3>Read Aloud</h3><p>Hear selected text or the main part of the page. Stop at any time.</p></article>
+        <article><h3>Simple Mode</h3><p>Higher contrast, roomier lines and no moving distractions.</p></article>
+        <article><h3>Step-by-Step Guide</h3><p>Numbered highlights on forms and key buttons, with a plain tip for each.</p></article>
+        <article class="warm"><h3>Emergency Help</h3><p>One orange button with clear advice: stop, protect your PIN, and who to call.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap" id="app">
+      <div class="appgrid">
+        <div>
+          <h2>CareWeb for Android</h2>
+          <p class="lead">Take CareWeb with you. The Android app brings text tools, read aloud, AI summary and step-by-step help to your phone.</p>
+          <a class="btn warm" href="careweb.apk" download="CareWeb.apk">Download Android app (.apk)</a>
+          <p class="note" id="appNote">Works on Android phones. Open this page on your phone to install it directly.</p>
+        </div>
+        <ol class="appsteps">
+          <li>Tap <b>Download</b> and open the file when it finishes.</li>
+          <li>If Android asks, allow installs from this browser (Settings, then Install unknown apps).</li>
+          <li>Tap <b>Install</b>, then open CareWeb and follow the setup. It may ask for Accessibility and “Display over other apps” permissions.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="demo">
+      <div class="wrap">
+        <h2>Try CareWeb right here</h2>
+        <p class="sub">This mini demo works without installing anything.</p>
+        <div class="demo">
+          <div class="controls" role="group" aria-label="Demo controls">
+            <button id="dSmaller" aria-label="Smaller text">A−</button>
+            <button id="dBigger" aria-label="Bigger text">A+</button>
+            <button id="dSimple" aria-pressed="false">Simple Mode</button>
+            <button id="dGuide" aria-pressed="false">Step-by-Step Guide</button>
+            <button id="dHelp" class="warm">Emergency Help</button>
+          </div>
+          <p id="dHelpBox" class="helpbox" role="alert" hidden><b>Stop and breathe.</b> Never share your PIN or password. In danger, call 112. For account problems, call the number on your bank card.</p>
+          <div class="mock" id="mock">
+            <h3>Sign in to Public Services</h3>
+            <p>Enter your details to view your benefits statement.</p>
+            <label for="pin">PIN code</label>
+            <span class="field"><input id="pin" placeholder="Enter your PIN code" autocomplete="off"><em class="tip">1. Type the PIN from your ID card.</em></span>
+            <label for="pw">Password</label>
+            <span class="field"><input id="pw" type="password" placeholder="Enter your password"><em class="tip">2. Your password stays private. Never share it.</em></span>
+            <span class="field"><button class="btn" type="button">Log in</button><em class="tip">3. Press Log in when both fields are filled.</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="install">
+    <div class="wrap fgrid">
+      <div>
+        <a class="brand light" href="#top"><svg width="32" height="32"><use href="#logo"/></svg>Care<span>Web</span></a>
+        <p>Care and clarity in every click.</p>
+        <p class="small">A student project for an entrepreneurship course. Concept only; not affiliated with any government service.</p>
+      </div>
+      <div>
+        <div class="ext-install">
+        <h3>Install in 4 steps</h3>
+        <ol>
+          <li>Download the extension with the button below and unzip it (right-click, Extract All).</li>
+          <li>Open <code>chrome://extensions</code> (or <code>edge://extensions</code>).</li>
+          <li>Turn on Developer mode, then choose Load unpacked.</li>
+          <li>Select the unzipped folder that directly contains <code>manifest.json</code>, then pin CareWeb to your toolbar.</li>
+        </ol>
+        <a class="btn dl" href="careweb-extension.zip" download>Download extension (.zip)</a>
+        </div>
+        <div class="app-install">
+          <h3>Install on your phone</h3>
+          <ol>
+            <li>Tap the button below and open the downloaded file.</li>
+            <li>If asked, allow installs from this browser.</li>
+            <li>Tap Install, then open CareWeb.</li>
+          </ol>
+          <a class="btn dl" href="careweb.apk" download="CareWeb.apk">Download Android app (.apk)</a>
+        </div>
+        <p class="ios-note">The CareWeb app is for Android. On iPhone or iPad, open this page on a computer to install the Chrome or Edge extension.</p>
+      </div>
+      <div><h3>Links</h3><a href="#how">How it works</a><a href="#features">Features</a><a href="#app">Android app</a><a href="#demo">Live demo</a></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="lang.js"></script>
+</body>
+</html>
